@@ -8,8 +8,8 @@ This repository is a complete Web Developer assessment submission: a responsive 
 
 > **Publication status**
 >
+> - **GitHub repository:** Published at [github.com/hhhhhhhh18/skillswap](https://github.com/hhhhhhhh18/skillswap).
 > - **Live website:** Pending HostPeppy upload — see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md). Add the verified URL here after deployment.
-> - **GitHub repository:** Pending push from this local repository. Add the public URL here after publication.
 > - **Submission mode:** Demonstration mode. The form validates and confirms responses in the browser but does not send or store them.
 
 ![SkillSwap homepage hero on desktop](docs/screenshots/00-home-hero-desktop.png)
@@ -304,7 +304,7 @@ The archive contains the contents of `out/` at its root, including `.htaccess`, 
 - **Email:** [Add your email address]
 - **Portfolio / LinkedIn:** [Add link if applicable]
 - **Live website:** [Add verified HostPeppy URL after deployment]
-- **GitHub repository:** [Add repository URL after publication]
+- **GitHub repository:** <https://github.com/hhhhhhhh18/skillswap>
 
 Official SkillSwap community contact details are not yet available. The footer uses an explicit placeholder rather than fabricated contact information.
 

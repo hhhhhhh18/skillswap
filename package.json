@@ -4,6 +4,13 @@
   "private": true,
   "description": "SkillSwap — a peer-to-peer student skill exchange platform.",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hhhhhhhh18/skillswap.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hhhhhhhh18/skillswap/issues"
+  },
   "engines": {
     "node": ">=20.9.0"
   },

@@ -4,9 +4,9 @@
 **Assessment:** Web Developer hiring assessment  
 **Prepared:** 28 December 2026  
 **Public live URL:** [Add verified HostPeppy HTTPS URL after deployment]  
-**GitHub repository:** [Add public repository URL after publication]
+**GitHub repository:** <https://github.com/hhhhhhhh18/skillswap>
 
-> **Completion note:** The application, tests, documentation, and static HostPeppy deployment package are complete and verified locally. The final HostPeppy upload and GitHub publication require account/domain access that was not available during preparation. Replace every bracketed placeholder before submitting.
+> **Completion note:** The application, tests, documentation, static HostPeppy deployment package, and public GitHub repository are complete and verified locally. The final HostPeppy upload requires account/domain access that was not available during preparation. Replace every remaining bracketed placeholder before submitting.
 
 ---
 
@@ -19,7 +19,7 @@
 | Phone number         | [Add your phone number, optional]   |
 | Location             | [Add city, state/country, optional] |
 | Portfolio / LinkedIn | [Add link, optional]                |
-| GitHub profile       | [Add GitHub profile URL]            |
+| GitHub profile       | <https://github.com/hhhhhhhh18>     |
 
 ---
 
@@ -394,9 +394,9 @@ All AI-assisted output was reviewed against the assessment requirements. No depl
 
 ## 16. GitHub repository link
 
-**Repository:** [Add public GitHub repository URL after publication]
+**Repository:** <https://github.com/hhhhhhhh18/skillswap>
 
-**Current status:** The project is prepared as a local Git repository with meaningful commits, a `.gitignore` that excludes environment files, dependencies, and build output, and complete documentation. Push to GitHub when account access is available, confirm the repository is public, and replace this placeholder.
+**Current status:** Published as a public GitHub repository with meaningful commits, a `.gitignore` that excludes environment files, dependencies, build output, and release archives, complete documentation, and genuine screenshots. The repository is publicly accessible at the URL above.
 
 ---
 
@@ -419,10 +419,10 @@ All AI-assisted output was reviewed against the assessment requirements. No depl
 - [x] Production static build succeeds.
 - [x] README, architecture, development, deployment, and assessment documentation completed.
 - [x] Word assessment document prepared.
-- [ ] GitHub repository published (pending GitHub account/repository creation and push).
+- [x] GitHub repository published: <https://github.com/hhhhhhhh18/skillswap>.
 - [ ] HostPeppy upload and HTTPS configured (pending cPanel/domain access).
 - [ ] Public HostPeppy URL opened and verified.
-- [ ] Placeholders for developer details, live URL, and GitHub URL replaced.
+- [ ] Remaining placeholders for developer details and live URL replaced.
 
 ---
 
