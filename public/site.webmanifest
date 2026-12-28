@@ -1,0 +1,23 @@
+{
+  "name": "SkillSwap — Peer-to-Peer Student Skill Exchange",
+  "short_name": "SkillSwap",
+  "description": "Learn something new, teach what you know, and connect with students who believe in growing together.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f4ec",
+  "theme_color": "#342b86",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

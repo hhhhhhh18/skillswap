@@ -1,0 +1,11 @@
+.next
+out
+node_modules
+coverage
+playwright-report
+test-results
+package-lock.json
+public/og-image.png
+public/favicon.ico
+public/apple-touch-icon.png
+public/.htaccess

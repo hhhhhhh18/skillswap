@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#342B86" opacity="0.12"/>
+    </pattern>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#1E1A33" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="#F7F4EC"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <circle cx="1050" cy="185" r="290" fill="#EEEAFF" opacity="0.85"/>
+  <circle cx="1135" cy="520" r="200" fill="#FFE9DB" opacity="0.8"/>
+
+  <!-- Brand lockup -->
+  <rect x="64" y="48" width="42" height="42" rx="13" fill="#342B86"/>
+  <path d="M74.5 65h19.5m-5.5-5.5 5.5 5.5-5.5 5.5" fill="none" stroke="#FFFDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M95.5 73H76m5.5 5.5L76 73l5.5-5.5" fill="none" stroke="#DFF36F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="120" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="800" letter-spacing="-1.2" fill="#1E1A33">Skill<tspan fill="#342B86">Swap</tspan></text>
+
+  <!-- Eyebrow pill -->
+  <rect x="64" y="126" width="342" height="40" rx="20" fill="#FFFDF8" stroke="#D9D3FF"/>
+  <circle cx="86" cy="146" r="5" fill="#6254E8"/>
+  <text x="101" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.7" fill="#342B86">PEER-TO-PEER LEARNING FOR STUDENTS</text>
+
+  <!-- Headline -->
+  <text x="62" y="262" font-family="Georgia, 'Times New Roman', serif" font-size="73" font-weight="600" letter-spacing="-3" fill="#1E1A33">Your Skills Have</text>
+  <text x="62" y="342" font-family="Georgia, 'Times New Roman', serif" font-size="73" font-weight="600" letter-spacing="-3" fill="#1E1A33">Value. <tspan fill="#342B86">Share Them</tspan></text>
+  <path d="M523 356c74-9 170-9 249 4" fill="none" stroke="#D8EC55" stroke-width="11" stroke-linecap="round"/>
+  <text x="62" y="422" font-family="Georgia, 'Times New Roman', serif" font-size="73" font-weight="600" letter-spacing="-3" fill="#1E1A33">With The World.</text>
+
+  <text x="66" y="482" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="500" fill="#5D5872">Learn something new, teach what you know, and grow together.</text>
+
+  <!-- Bottom chips -->
+  <rect x="64" y="534" width="168" height="42" rx="21" fill="#342B86"/>
+  <text x="148" y="561" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFDF8">Explore Skills</text>
+  <rect x="246" y="534" width="194" height="42" rx="21" fill="#FFFDF8" stroke="#DED9CF"/>
+  <text x="343" y="561" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#1E1A33">Share Your Skills</text>
+  <text x="466" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#5D5872">16 skills · 4 categories</text>
+
+  <!-- Illustration -->
+  <g transform="rotate(3 970 330)">
+    <rect x="760" y="112" width="382" height="430" rx="58" fill="#EEEAFF" stroke="#D9D3FF" stroke-width="2"/>
+  </g>
+
+  <g transform="rotate(-2.5 940 230)" filter="url(#cardShadow)">
+    <rect x="782" y="146" width="300" height="170" rx="26" fill="#FFFDF8" stroke="#DED9CF" stroke-width="2"/>
+    <circle cx="816" cy="180" r="21" fill="#342B86"/>
+    <text x="816" y="186" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">A</text>
+    <text x="848" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#1E1A33">Aarav</text>
+    <text x="848" y="197" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#5D5872">Computer science student</text>
+    <rect x="1043" y="158" width="26" height="18" rx="9" fill="#F7F4EC"/>
+    <text x="1056" y="170" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="800" fill="#5D5872">DEMO</text>
+    <rect x="800" y="216" width="264" height="38" rx="12" fill="#F7F4EC"/>
+    <text x="814" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="800" letter-spacing="1" fill="#5D5872">CAN TEACH</text>
+    <text x="814" y="247" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#1E1A33">React Development</text>
+    <rect x="800" y="260" width="264" height="38" rx="12" fill="#F7F4EC"/>
+    <text x="814" y="276" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="800" letter-spacing="1" fill="#5D5872">WANTS TO LEARN</text>
+    <text x="814" y="291" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#1E1A33">UI/UX Design</text>
+  </g>
+
+  <g transform="rotate(2.5 1000 435)" filter="url(#cardShadow)">
+    <rect x="850" y="360" width="300" height="170" rx="26" fill="#FFFDF8" stroke="#DED9CF" stroke-width="2"/>
+    <circle cx="884" cy="394" r="21" fill="#FF9364"/>
+    <text x="884" y="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#1E1A33">M</text>
+    <text x="916" y="392" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#1E1A33">Meera</text>
+    <text x="916" y="411" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#5D5872">Design student</text>
+    <rect x="868" y="430" width="264" height="38" rx="12" fill="#F7F4EC"/>
+    <text x="882" y="446" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="800" letter-spacing="1" fill="#5D5872">CAN TEACH</text>
+    <text x="882" y="461" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#1E1A33">UI/UX Design</text>
+    <rect x="868" y="474" width="264" height="38" rx="12" fill="#F7F4EC"/>
+    <text x="882" y="490" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="800" letter-spacing="1" fill="#5D5872">WANTS TO LEARN</text>
+    <text x="882" y="505" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#1E1A33">React Development</text>
+  </g>
+
+  <circle cx="966" cy="329" r="34" fill="#342B86" stroke="#F7F4EC" stroke-width="8"/>
+  <path d="M952 324h26m-7-7 7 7-7 7" fill="none" stroke="#FFFDF8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M980 336h-26m7 7-7-7 7-7" fill="none" stroke="#DFF36F" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="852" y="72" width="236" height="38" rx="19" fill="#DFF36F" stroke="#1E1A33" stroke-opacity="0.1"/>
+  <circle cx="874" cy="91" r="7" fill="none" stroke="#1E1A33" stroke-width="2.2"/>
+  <path d="m870.5 91 2.5 2.5 4.5-5" fill="none" stroke="#1E1A33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="890" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#1E1A33">Complementary match</text>
+
+  <text x="851" y="580" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#5D5872">Illustrative sample profiles — not real users</text>
+</svg>
